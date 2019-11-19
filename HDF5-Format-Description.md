@@ -9,16 +9,20 @@ filename.hdf5
 > Groups
 >> Group : taxidata
 >>> Group :  {'Fields'}
+
 >> Group : Errors
 >> Group : remain
 >> Group : Trip(optional)
 >>> Dataset : origins
 >>> Dataset : destinations
+
 >> Group : etc. (optional)
+
 > Datasets
 >> Dataset : TimeTable
 >> Dataset : TripTable (optional)
 >> Dataset : id_list
+
 > attributes
 >> Date
 >> TotalNumber
