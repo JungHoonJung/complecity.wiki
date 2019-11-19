@@ -9,7 +9,7 @@ Here is brief description of hierachy of our data.
 > ***Groups***
 >> Group : **taxidata**
 >> - Group for taxi.
->>> Group :  {'Fields'}
+>>> Dataset :  {'Fields'}
 >>> - 'field' can be anything (i.e. latitude, longitude, time etc.) but all data must have same length.
 >>>> ***attributes***
 >>>>> None sign : (sign of None)
@@ -33,6 +33,7 @@ Here is brief description of hierachy of our data.
 > ***Datasets***
 >> Dataset : **TimeTable**
 >> - 2d array saving index of data with axes (time. id_index).
+>>
 >> Dataset : **id_list**
 >> - id index for TimeTable.
 >
